@@ -1,0 +1,14 @@
+version: 1
+crops:
+  crop_carrot:
+    name: "胡萝卜"
+    seedItemId: "seed_carrot"
+    unlockLevel: 1
+    growSeconds: 7200
+    witherSeconds: 14400
+    baseYield: 100
+    harvestGoldPerYield: 1
+    harvestExp: 30
+    maxStealCount: 3
+    maxStealRatioBp: 3000
+    stealRatioPerTimeBp: 1000

@@ -1,0 +1,23 @@
+{
+  "date": "2026-05-08",
+  "executor": "Codex",
+  "topic": "资产一致性与数据归属",
+  "priority": "high",
+  "known": [
+    "金币和物品都被定义为强资产，需要流水和幂等。",
+    "当前文档希望通过 MongoDB transaction 处理种植、施肥、收获、偷菜、邮件领取。",
+    "Farm 文档同时保存 plots、level、exp、stealDaily。"
+  ],
+  "unknown": [
+    "玩家等级和经验的唯一归属是否在 Player/Farm 之间二选一。",
+    "偷菜次数与好友限额是否应当归属玩家日状态，而不是农场快照。",
+    "排行榜与奖励结算是否接受最终一致，还是要求准实时且可审计。"
+  ],
+  "evidence": [
+    "farm-game-server-design.md:283-320",
+    "farm-game-server-design.md:332-346",
+    "farm-game-server-design.md:466-546",
+    "farm-game-server-design.md:736-765"
+  ],
+  "assessment": "这些问题直接决定数据库选型、事务边界和后续服务拆分方式，是当前设计的关键决策点。"
+}

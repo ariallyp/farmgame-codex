@@ -1,0 +1,41 @@
+{
+  "date": "2026-05-08",
+  "executor": "Codex",
+  "task": "评审并重构类似 QQ 农场的游戏服务端设计文档",
+  "artifacts": [
+    "farm-game-server-design.md"
+  ],
+  "location": {
+    "primaryDocument": "farm-game-server-design.md",
+    "workspaceRoot": "D:\\project\\farmgame-codex"
+  },
+  "currentState": {
+    "summary": "当前工作区只有一份服务端架构设计文档，没有代码、测试脚本或部署目录。",
+    "implementationStatus": "文档阶段，未进入工程实现。",
+    "similarCases": [
+      "模块化单体 + 资产流水 + 幂等请求",
+      "懒计算作物成熟状态",
+      "Redis 承担排行榜与缓存投影"
+    ]
+  },
+  "techStack": {
+    "language": "Go",
+    "framework": "Gin 或 Fiber",
+    "storage": [
+      "MongoDB",
+      "Redis"
+    ],
+    "deployment": "Docker Compose"
+  },
+  "testing": {
+    "existingTests": [],
+    "verificationMode": "仅文档审查，无可执行代码"
+  },
+  "observations": [
+    "文档整体方向正确，优先关注玩法闭环、资产一致性和渐进拆分。",
+    "当前方案把农场状态、成长属性、每日偷菜计数混放在 Farm 文档里，数据所有权边界不清。",
+    "文档声称配置热更只影响新种植，但当前地块模型没有保存足够的结算快照，实际无法保证。",
+    "如果沿用 MongoDB 文档聚合 + 全 Farm 乐观锁，偷菜与收获的热点冲突会被放大。",
+    "排行榜、周榜结算和事件投影仍偏“设计意图”，还没有收敛成可靠的落地协议。"
+  ]
+}

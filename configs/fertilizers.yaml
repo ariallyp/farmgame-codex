@@ -1,0 +1,10 @@
+version: 1
+fertilizers:
+  fert_quick:
+    name: "速效化肥"
+    reduceSeconds: 3600
+    maxPerCrop: 2
+  fert_super:
+    name: "超级化肥"
+    reduceSeconds: 7200
+    maxPerCrop: 1

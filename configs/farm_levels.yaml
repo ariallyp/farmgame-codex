@@ -1,0 +1,17 @@
+version: 1
+levels:
+  - level: 1
+    expRequired: 0
+    maxPlots: 6
+    dailyStealLimit: 20
+    maxFriends: 50
+  - level: 2
+    expRequired: 200
+    maxPlots: 7
+    dailyStealLimit: 22
+    maxFriends: 60
+  - level: 3
+    expRequired: 500
+    maxPlots: 8
+    dailyStealLimit: 25
+    maxFriends: 80

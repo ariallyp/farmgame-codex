@@ -1,0 +1,25 @@
+app:
+  name: farmgame
+  env: dev
+  httpAddr: ":8080"
+  sessionTTLSeconds: 86400
+  initialGold: 100
+  initialPlots: 6
+  initialSeedItemId: seed_carrot
+  initialSeedQuantity: 20
+  initialFertilizerItemId: fert_quick
+  initialFertilizerQuantity: 3
+
+mysql:
+  host: "192.168.1.124"
+  port: 3306
+  user: root
+  password: root123456
+  database: "farm-game"
+  maxOpenConns: 20
+  maxIdleConns: 5
+
+redis:
+  addr: "127.0.0.1:6379"
+  db: 6
+  password: ""

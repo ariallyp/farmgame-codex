@@ -1,0 +1,29 @@
+# Go 构建产物
+bin/
+dist/
+build/
+*.exe
+*.test
+*.out
+
+# 运行日志与临时文件
+*.log
+tmp/
+temp/
+
+# 本地环境与密钥
+.env
+.env.*
+!.env.example
+
+# IDE 与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 覆盖率与性能分析产物
+coverage/
+coverage.out
+*.prof
+
